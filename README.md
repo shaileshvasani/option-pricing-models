@@ -38,7 +38,7 @@ Other results:
 
 - Trinomial European option prices (500 steps) match Black-Scholes closely: absolute errors between 0.0002 and 0.0062 for stock prices 100–150.
 - Monte Carlo European call prices (all three solvers, 30,000–100,000 paths) are within 0.006 of the Black-Scholes price of 0.2830.
-- For the S&P 100 call (strike 1260, 59 contracts traded), buying on 15 Aug 2019 and exercising on 13 Sep 2019 gave a net profit of about USD 2,470 on an outlay of USD 1,717.
+-  For the S&P 100 call (strike 1260, volume 59), buying on 15 Aug 2019 and holding to expiry on 13 Sep 2019 gave a profit of about USD 2,470 on an outlay of USD 1,717. This counts one unit per contract (no 100x multiplier) and excludes fees.
 
 ## How to run
 
